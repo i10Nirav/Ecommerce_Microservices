@@ -1,0 +1,11 @@
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\bin\Debug\net8.0\Shared.Contracts.deps.json
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\bin\Debug\net8.0\Shared.Contracts.dll
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\bin\Debug\net8.0\Shared.Contracts.pdb
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\obj\Debug\net8.0\Shared.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\obj\Debug\net8.0\Shared.Contracts.AssemblyInfoInputs.cache
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\obj\Debug\net8.0\Shared.Contracts.AssemblyInfo.cs
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\obj\Debug\net8.0\Shared.Contracts.csproj.CoreCompileInputs.cache
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\obj\Debug\net8.0\Shared.Contracts.dll
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\obj\Debug\net8.0\refint\Shared.Contracts.dll
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\obj\Debug\net8.0\Shared.Contracts.pdb
+D:\Nirav Data\Ecommerce_Microservices\src\Shared\Shared.Contracts\obj\Debug\net8.0\ref\Shared.Contracts.dll
